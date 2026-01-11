@@ -1,0 +1,30 @@
+Na body
+
+HTML
+
+Imamo header
+
+section
+-H1
+-p
+section 2
+toggle btn
+
+Imamo main
+
+section
+grid 4 items
+Svaki item
+p sa ikonom i tekstom
+p sa brojem
+p folowers
+p sa ikonom i tekstom
+
+section 2
+
+-H2
+grid 2 reda 4 items u redu
+
+
+Css
+
